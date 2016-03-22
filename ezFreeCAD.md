@@ -2,4 +2,5 @@ This project depends on [ezFreeCAD](https://github.com/AFMD/ezFreeCAD). It inclu
 ```bash
 git submodule update --recursive --init --remote
 git add ezFreeCAD
+git commit -m "sync ezFreeCAD"
 ```
