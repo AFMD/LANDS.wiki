@@ -4,3 +4,9 @@ git submodule update --recursive --init --remote
 git add python/ezFreeCAD
 git commit -m "sync ezFreeCAD"
 ```
+
+For reference, I added the submodule like this:
+```
+cd python
+git submodule add https://github.com/AFMD/ezFreeCAD.git
+```
